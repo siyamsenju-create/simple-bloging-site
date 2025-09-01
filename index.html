@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<center>
+  <!-- Header -->
+  <header>
+    <h1>My Blog</h1>
+    <p>Write and share your thoughts</p>
+  </header>
+
+  <!-- Blog Form -->
+  <div class="blog-form">
+    <input type="text" id="title" placeholder="Enter blog title" required>
+    <textarea id="content" rows="6" placeholder="Write your blog here..." required></textarea>
+    <button onclick="addPost()">Publish</button>
+  </div>
+
+  <!-- Blog Posts -->
+  <div class="posts" id="posts">
+    <!-- New posts will appear here -->
+  </div>
+
+  <script src="script.js"></script>
+  </center>
+
+</body>
+</html>
